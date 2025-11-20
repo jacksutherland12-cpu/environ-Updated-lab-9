@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perry’s Deep World – Environment Report</title>
+
+  <link rel="stylesheet" href="env02.css" type="text/css" />
+
+  
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="env02_temp.js" defer></script>
+</head>
+
+<body>
+  <h1>Perry’s Deep World – Environment Report</h1>
+
+  <div class="report">
+    <p><strong>Daily Conditions in Perry’s Deep World</strong></p>
+    <p>Today’s water temp: 12°C, visibility: fair, current: gentle.</p>
+    <p>Main habitats we visit: deep blue, reef cave, kelp forest.</p>
+    <p>Perry the Blue & yellow reef fish likes the deep blue and feels curious.</p>
+    <p>Spike the Purple tang prefers the reef cave and is chill.</p>
+    <p><em>Note: Perry is feeling curious today.</em></p>
+  </div>
+
+ <div class="scene">
+    <img id="spike" src="fish1.jpg" alt="purple tang fish">
+    <img id="perry" src="fish2.jpg" alt="blue reef fish">
+</div>
+
+
+  <div id="temp-wrap">
+    <button id="temp-button">Check Water Temperature</button>
+    <div id="output"></div>
+  </div>
+
+  <section id="prefs">
+    <h2>Fish Temperature Preferences</h2>
+
+    <div class="temp-grid">
+      <div class="temp-card cold"
+           data-msg="Cold: Perry (blue & yellow reef fish) likes this the most. Spike is okay but not thrilled.">
+        <span>Cold (≤ 59°F)</span>
+      </div>
+
+      <div class="temp-card cool"
+           data-msg="Cool: Spike (purple tang) prefers this. Perry is fine here too.">
+        <span>Cool (58–68°F)</span>
+      </div>
+
+      <div class="temp-card warm"
+           data-msg="Warm: Perry enjoys warm water. Spike is still comfy.">
+        <span>Warm (68–78°F)</span>
+      </div>
+
+      <div class="temp-card tropical"
+           data-msg="Tropical: Perry tolerates this better; Spike gets a bit grumpy.">
+        <span>Tropical (78°F+)</span>
+      </div>
+    </div>
+
+    <div id="fish-output"></div>
+  </section>
+
+</body>
+</html>
